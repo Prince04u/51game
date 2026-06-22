@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://51gamelogin.app/sitemap.xml
